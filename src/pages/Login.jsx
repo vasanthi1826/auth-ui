@@ -4,7 +4,7 @@ import { FiEye, FiEyeOff } from "react-icons/fi";
 import { FcGoogle } from "react-icons/fc";
 import { FaFacebook } from "react-icons/fa";
 import AuthLayout from "../components/AuthLayout";
-import img from "../assets/people.svg";
+import "../Auth.css";
 export default function Login() {
     const [email, setEmail ] = useState("");
     const [password, setPassword] = useState("");
